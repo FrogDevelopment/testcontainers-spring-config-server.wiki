@@ -79,5 +79,6 @@ docker-compose.yml
       SPRING_CLOUD_CONFIG_SERVER_GIT_DEFAULT_LABEL: develop
       SPRING_CLOUD_CONFIG_SERVER_GIT_CLONE_ON_START: 'false'
 ```
-TODO
+# TODO
 - add authentication configuration
+https://cloud.spring.io/spring-cloud-config/reference/html/#_git_ssh_configuration_using_properties
