@@ -30,7 +30,7 @@ testcontainer:
       health-path: /actuator/health             # Path to the actuator health's endpoint, default to "/actuator/health".
 ```
 
-It is possible to locally enable/disable the run of the testcontainer by setting the property embedded.config-server.enabled to false:
+It is possible to locally enable/disable the run of the testcontainer by setting the property `embedded.config-server.enabled` to false:
 ```java
 @SpringBootTest(properties = {
         "testcontainer.config-server.enabled=false",
@@ -72,7 +72,7 @@ docker-compose.yml
     ports:
       - 8888:8080
     environment:
-      SPRING_CLOUD_CONFIG_SERVER_GIT_URI: git@github.FrogDevelopment/testcontainer-spring-config-server.git
+      SPRING_CLOUD_CONFIG_SERVER_GIT_URI: your own git uri
       SPRING_CLOUD_CONFIG_SERVER_GIT_DEFAULT_LABEL: develop
       SPRING_CLOUD_CONFIG_SERVER_GIT_TIMEOUT: 15
       SPRING_CLOUD_CONFIG_SERVER_GIT_REFRESH_RATE: 30
