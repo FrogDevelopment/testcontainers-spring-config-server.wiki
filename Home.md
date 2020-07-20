@@ -2,15 +2,16 @@
 Add the dependency for Testcontainer Spring Config Server in your spring boot application:
 
 ```groovy
-testImplementation "com.frog-development.testcontainers:testcontainers-config-server:Hoxton.SR6"
+testImplementation 'com.frog-development.testcontainers:testcontainers-config-server:Hoxton.SR6'
 ```
 
-The auto-configuration will launch a container [testcontainer-config-server](https://hub.docker.com/repository/docker/frogdevelopment/testcontainer-config-server) to be used during your integration tests.
+N.B.: The tag will use the [Spring Cloud Release](https://github.com/spring-projects/spring-cloud/wiki/Spring-Cloud-Hoxton-Release-Notes) tag, to easily understand what version of spring is used.
+
+The auto-configuration will automatically launch 1 container [testcontainer-config-server](https://hub.docker.com/repository/docker/frogdevelopment/testcontainer-config-server) to be used during your integration tests.
 
 
 # Customization
-
-Here are the default, customizable values embedded by default with the dependency : 
+Here are the default values embedded by default with the dependency : 
 ```yaml
 testcontainer:
   config-server:
